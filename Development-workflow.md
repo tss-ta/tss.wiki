@@ -47,4 +47,4 @@
 * Git How To — [интерактивная обучалка](http://githowto.com/ru)
 * Pro Git Book [(по-русски)](http://git-scm.com/book/ru/v1).
 * Ветвление в Git — [Приёмы работы с ветками](http://git-scm.com/book/ru/v1/%D0%92%D0%B5%D1%82%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-Git-%D0%9F%D1%80%D0%B8%D1%91%D0%BC%D1%8B-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D0%B2%D0%B5%D1%82%D0%BA%D0%B0%D0%BC%D0%B8)
-* [Удачная модель ветвления для Git](http://habrahabr.ru/post/106912/)
+* [Удачная модель ветвления для Git](http://habrahabr.ru/post/106912/), а также [оригинал](https://help.github.com/articles/using-pull-requests/) этой статьи
