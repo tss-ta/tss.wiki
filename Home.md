@@ -26,9 +26,11 @@
 ## Что дальше
 На странице [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle) написано, как предлагается работать в этом окружении. Читайте, спрашивайте.
 
+На странице [Q&A](https://github.com/tss-ta/tss/wiki/Q&A) публикуются наши вопросы кураторам и их ответы нам. Читайте, дополняйте.
+
 
 ## Документация по окружению
-Если вдруг будет интересно, то вот [документация по OpenShift-у](https://access.redhat.com/documentation/en-US/OpenShift_Online/2.0/html/User_Guide/index.html)
+Если вдруг будет интересно, то вот [документация по OpenShift-у](https://access.redhat.com/documentation/en-US/OpenShift_Online/2.0/html/User_Guide/index.html).
 
 ## Вопросы
 ### Структура проекта
