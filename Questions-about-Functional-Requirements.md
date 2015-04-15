@@ -30,6 +30,9 @@ There are plenty of them but fill free to add some more.
 * (ACK 8) Price  for TO should dynamically change while user selects his TO options?
 * (RI 2,3) Should connection between car and driver be stored for every TO? (What If either car or driver is deleted?)
 * (RI 7) Only number of driver license should be stored? Or allowed vehicle types for a driver too?
+
+> Vehicle types and expired date should be stored
+
 * (TRK 1, DHS 6) Is tracking number supposed to be known only by respective customer? Can user be identified by this number?
 * (DHS 1) Do special services need to be presented on dashboards? Or only ordinary TOs? 
 * (DHS 2, EML 3-5) Updated TOs become queued or assigned? What if customer changes some critical parameters and currently assigned driver does not comply with them?
