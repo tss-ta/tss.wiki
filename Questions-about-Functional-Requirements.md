@@ -20,7 +20,7 @@ There are plenty of them but fill free to add some more.
 * (ROL 6) User needs to have some interface to add his points of interest or they should automatically be added after TO?
 * (ROL 8, ACK 5, EML 6) Who sets Complete state for TO, customer or driver? 
 
->Driver
+> Driver
 
 * (ROL 9) Is there any means for customer to contact driver for some order details or explanations?
 * (PRQ 5-10) Additional services are processed like ordinary TOs or it's a completely separate functionality?
@@ -36,7 +36,10 @@ There are plenty of them but fill free to add some more.
 * (EML 1) Is there any implicit conditions for sending emails (not stated in other EML requirements)?
 * (EML 5) Can driver refuse a TO and what system should do with it?
 * (INT 2) What kind of operation should be performed from map window? Can it be start and destination points selection? 
-* (REP 2) Every group has to obtain rights to view some kind of report from admin?   
+* (REP 2) Every group has to obtain rights to view some kind of report from admin?  
+
+> Yes
+ 
 * (REP 3) Only admin user has access to all TOs, drivers and cars? Any user can get access to other user’s data through reports (assuming he was granted with view report rights by admin)?
 * (DP 2) Any special services have to be presented in those 10000 TOs?
 * (OOS 1) No means for addition of another language should be provided?
