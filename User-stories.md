@@ -16,9 +16,6 @@ All the actors (apart from a Visitor) are referred to as **Users**.
 * As a signed-in user I want to see my personalized dashboard
 
 ### Administration
-* As an Administrator I want to create new users of the system so others can sign-in
-** Logins / e-mails of users need to be unique
-** Admin sets a password (needs to re-type it)
 * As a Administrator I want to create, delete or edit driver accounts
 * As a Administrator I want to create, delete or edit cars
 * As a Administrator I want to change tariffs and review reports
