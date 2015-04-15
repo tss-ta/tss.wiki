@@ -1,5 +1,4 @@
 ## Actors (roles)
-* Development Team Member
 * Administrator
 * Driver
 * Customer User
