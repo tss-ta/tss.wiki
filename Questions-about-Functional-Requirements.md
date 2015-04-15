@@ -14,7 +14,9 @@ There are plenty of them but fill free to add some more.
 * (REG 5) Are there any mandatory fields in user info or we can implement anything we want?
 * (ROL 2, ACK 11) Is there any specific tariffing policy, i.e. some services add a value to total price and other services multiply overall price by some coefficient?
 * (ROL 4) Can one user be in many groups or only in one?
+
 > User can be in many groups according to ROL 4. Also role can be assigned to group or user according to ROL 5   
+
 * (ROL 6) User needs to have some interface to add his points of interest or they should automatically be added after TO?
 * (ROL 8, ACK 5, EML 6) Who sets Complete state for TO, customer or driver? 
 * (ROL 9) Is there any means for customer to contact driver for some order details or explanations?
