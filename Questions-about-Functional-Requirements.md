@@ -1,6 +1,9 @@
 Here I posted questions about some uncertainty in functional requirements.
 There are plenty of them but fill free to add some more.
 * What is Taxi Order? Is special services included or it's just a point-to-point transportation?
+> Taxi Order is a contract between the Customer User and Taxi Service to provide transportation services from point A to point B. 
+> From low-level design side Taxi Order is plain object which have some mandatory fields and lifecycle.
+
 * What is Resource Inventory? It's cars, or cars and drivers?
 * (REG 1) Isn't there a fourth role in the system - unregistered user?
 * (REG 4) Is there any restrictions on taxi ordering for unregistered users?
