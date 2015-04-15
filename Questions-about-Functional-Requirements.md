@@ -36,17 +36,29 @@ There are plenty of them but fill free to add some more.
 
 * (ROL 9) Is there any means for customer to contact driver for some order details or explanations?
 * (PRQ 5-10) Additional services are processed like ordinary TOs or it's a completely separate functionality?
+
+> Yes, like ordinary TO from db-level and separatly (it is not required) from ui-level.
+
 * (PRQ 16, INT 1) Route map should be a picture or interactive object?
+
+> According to NC.KYIV.KPI.2015.TDS.INT.2 map should be interactive object.
+
 * (PRQ 18) Can price somehow return to its initial value? How can user be removed from blacklist?
 
 > Out of scope.
 
 * (PRQ 20) Existing TOs' maps should be stored as pictures or as coordinates? Map service can build different routes for the same coordinates over time.
+
+> It would be nice stored as coordinates. Try to google (http://stackoverflow.com/questions/9296407/storing-complete-google-maps-route)
+
 * (ACK 8) Price  for TO should dynamically change while user selects his TO options?
 
 > Yes, in case when current and destination addresses already filled in.
 
 * (RI 2,3) Should connection between car and driver be stored for every TO? (What If either car or driver is deleted?)
+
+> Let set these fields as null.
+
 * (RI 7) Only number of driver license should be stored? Or allowed vehicle types for a driver too?
 
 > Vehicle types and expired date should be stored
