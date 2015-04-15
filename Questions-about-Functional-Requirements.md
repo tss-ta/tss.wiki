@@ -19,6 +19,9 @@ There are plenty of them but fill free to add some more.
 
 * (ROL 6) User needs to have some interface to add his points of interest or they should automatically be added after TO?
 * (ROL 8, ACK 5, EML 6) Who sets Complete state for TO, customer or driver? 
+
+>Driver
+
 * (ROL 9) Is there any means for customer to contact driver for some order details or explanations?
 * (PRQ 5-10) Additional services are processed like ordinary TOs or it's a completely separate functionality?
 * (PRQ 16, INT 1) Route map should be a picture or interactive object?
