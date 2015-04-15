@@ -7,8 +7,10 @@ There are plenty of them but fill free to add some more.
 * What is Resource Inventory? It's cars, or cars and drivers?
 > cars and drivers
 * (REG 1) Isn't there a fourth role in the system - unregistered user?
-* (REG 4) Is there any restrictions on taxi ordering for unregistered users?
+* (REG 4) Is there any restrictions on taxi ordering for unregistered users? 
+ 
 > Yes, NC.KYIV.KPI.2015.TDS.ROL.6
+
 * (REG 5) Are there any mandatory fields in user info or we can implement anything we want?
 * (ROL 2, ACK 11) Is there any specific tariffing policy, i.e. some services add a value to total price and other services multiply overall price by some coefficient?
 * (ROL 4) Can one user be in many groups or only in one?
