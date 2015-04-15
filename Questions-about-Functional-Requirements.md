@@ -5,6 +5,7 @@ There are plenty of them but fill free to add some more.
 > From low-level design side Taxi Order is plain object which have some mandatory fields and lifecycle.
 
 * What is Resource Inventory? It's cars, or cars and drivers?
+> cars and drivers
 * (REG 1) Isn't there a fourth role in the system - unregistered user?
 * (REG 4) Is there any restrictions on taxi ordering for unregistered users?
 * (REG 5) Are there any mandatory fields in user info or we can implement anything we want?
