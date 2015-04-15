@@ -38,6 +38,9 @@ There are plenty of them but fill free to add some more.
 * (PRQ 5-10) Additional services are processed like ordinary TOs or it's a completely separate functionality?
 * (PRQ 16, INT 1) Route map should be a picture or interactive object?
 * (PRQ 18) Can price somehow return to its initial value? How can user be removed from blacklist?
+
+> Out of scope.
+
 * (PRQ 20) Existing TOs' maps should be stored as pictures or as coordinates? Map service can build different routes for the same coordinates over time.
 * (ACK 8) Price  for TO should dynamically change while user selects his TO options?
 
