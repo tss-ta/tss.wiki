@@ -40,6 +40,9 @@ There are plenty of them but fill free to add some more.
 * (PRQ 18) Can price somehow return to its initial value? How can user be removed from blacklist?
 * (PRQ 20) Existing TOs' maps should be stored as pictures or as coordinates? Map service can build different routes for the same coordinates over time.
 * (ACK 8) Price  for TO should dynamically change while user selects his TO options?
+
+> Yes, in case when current and destination addresses already filled in.
+
 * (RI 2,3) Should connection between car and driver be stored for every TO? (What If either car or driver is deleted?)
 * (RI 7) Only number of driver license should be stored? Or allowed vehicle types for a driver too?
 
@@ -49,6 +52,9 @@ There are plenty of them but fill free to add some more.
 * (DHS 1) Do special services need to be presented on dashboards? Or only ordinary TOs? 
 * (DHS 2, EML 3-5) Updated TOs become queued or assigned? What if customer changes some critical parameters and currently assigned driver does not comply with them?
 * (EML 1) Is there any implicit conditions for sending emails (not stated in other EML requirements)?
+
+> No.
+
 * (EML 5) Can driver refuse a TO and what system should do with it?
 * (INT 2) What kind of operation should be performed from map window? Can it be start and destination points selection? 
 * (REP 2) Every group has to obtain rights to view some kind of report from admin?  
