@@ -1,11 +1,30 @@
 Here I posted questions about some uncertainty in functional requirements.
 There are plenty of them but fill free to add some more.
+* What is Taxi Order? Is special services included or it's just a point-to-point transportation?
 * What is Resource Inventory? It's cars, or cars and drivers?
 * (REG 1) Isn't there a fourth role in the system - unregistered user?
 * (REG 4) Is there any restrictions on taxi ordering for unregistered users?
 * (REG 5) Are there any mandatory fields in user info or we can implement anything we want?
-* (ROL 2) Is there any specific tariffing policy, i.e. some services add a value to total price and other services multiply overall price by some coefficient?
+* (ROL 2, ACK 11) Is there any specific tariffing policy, i.e. some services add a value to total price and other services multiply overall price by some coefficient?
 * (ROL 4) Can one user be in many groups or only in one?
 * (ROL 6) User needs to have some interface to add his points of interest or they should automatically be added after TO?
-* (ROL 8) Who sets Complete state for TO, customer or driver? 
+* (ROL 8, ACK 5, EML 6) Who sets Complete state for TO, customer or driver? 
 * (ROL 9) Is there any means for customer to contact driver for some order details or explanations?
+* (PRQ 5-10) Additional services are processed like ordinary TOs or it's a completely separate functionality?
+* (PRQ 16, INT 1) Route map should be a picture or interactive object?
+* (PRQ 18) Can price somehow return to its initial value? How can user be removed from blacklist?
+* (PRQ 20) Existing TOs' maps should be stored as pictures or as coordinates? Map service can build different routes for the same coordinates over time.
+* (ACK 8) Price  for TO should dynamically change while user selects his TO options?
+* (RI 2,3) Should connection between car and driver be stored for every TO? (What If either car or driver is deleted?)
+* (RI 7) Only number of driver license should be stored? Or allowed vehicle types for a driver too?
+* (TRK 1, DHS 6) Is tracking number supposed to be known only by respective customer? Can user be identified by this number?
+* (DHS 1) Do special services need to be presented on dashboards? Or only ordinary TOs? 
+* (DHS 2, EML 3-5) Updated TOs become queued or assigned? What if customer changes some critical parameters and currently assigned driver does not comply with them?
+* (EML 1) Is there any implicit conditions for sending emails (not stated in other EML requirements)?
+* (EML 5) Can driver refuse a TO and what system should do with it?
+* (INT 2) What kind of operation should be performed from map window? Can it be start and destination points selection? 
+* (REP 2) Every group has to obtain rights to view some kind of report from admin?   
+* (REP 3) Only admin user has access to all TOs, drivers and cars? Any user can get access to other user’s data through reports (assuming he was granted with view report rights by admin)?
+* (DP 2) Any special services have to be presented in those 10000 TOs?
+* (OOS 1) No means for addition of another language should be provided?
+* (OOS 2) What is meant by location management? Is it translation of addresses into coordinates and vice versa?
