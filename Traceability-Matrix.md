@@ -36,4 +36,32 @@
 | PRQ.18 | Registered and authorized Customer User may not use the ordered taxi. In this case TO status will change to “Refused” and user’s phone will be included into “black list”. Next time the TO price for this user will be higher. If user orders taxi and then ignores it for 3 times –the user should be notified about his sending to “black list” and next time  user’s order will not be proceeded by taxi system.  | M | - | - | None | - | - | - | - | - |
 | PRQ.19 | The system should indicate taxi route on map.  | M | - | - | None | - | - | - | - | - |
 | PRQ.20 | Users are able to review existing TOs that correspond to their Customer Account on the map. | O | - | - | None | - | - | - | - | - |
- 
+| ACK.1 | The system should provide ability to create a new Taxi Order with Status “Queued” for a Customer User  | M | - | - | None | - | - | - | - | - |
+| ACK.2 | The system shall provide ability to send to processing the created Taxi Order. Driver can accept this TO. Once accepted, order is in state “Assigned”  | M | - | - | None | - | - | - | - | - |
+| ACK.3 | When Driver picks up Customer User TO changes its state to “In Progress”  | M | - | - | None | - | - | - | - | - |
+| ACK.4 | As long as driver and customer are getting to destination, TO has status “In progress”.    | M | - | - | None | - | - | - | - | - |
+| ACK.5 | When Customer User gets his destination, TO changes its state from “In progress” to “Completed”  | M | - | - | None | - | - | - | - | - |
+| ACK.6 | TO with status “Completed” are displayed as history on Customer and Driver dashboards  | M | - | - | None | - | - | - | - | - |
+| ACK.7 | User is able to review existing TOs in own dashboard  | M | - | - | None | - | - | - | - | - |
+| ACK.8 | System should calculate price for each TO immediately after current and destination addresses were filled  | M | - | - | None | - | - | - | - | - |
+| ACK.9 | System should mark TO path on map  | M | - | - | None | - | - | - | - | - |
+| ACK.10 | The system should allow Customer User to enter the Location for each Taxi Order   | M | - | - | None | - | - | - | - | - |
+| ACK.11 | The system should provide to set different Taxi Price on one route for different car category, time, day of week.  | M | - | - | None | - | - | - | - | - |
+| RI.1 | The system should document Cars and provide ability to create one.   | M | - | - | None | - | - | - | - | - |
+| RI.2 | The system should document Drivers as entities linked with Cars.   | M | - | - | None | - | - | - | - | - |
+| RI.3 | The system should allow deleting of Cars and Drivers.   | M | - | - | None | - | - | - | - | - |
+| RI.4 | The system should take into account dependencies between cars category and taxi order price.   | M | - | - | None | - | - | - | - | - |
+| RI.5 | The system should allow creating Cars only by Admin.   | M | - | - | None | - | - | - | - | - |
+| RI.6 | The system should allow creating Drivers and linking it to Cars by Admin.   | M | - | - | None | - | - | - | - | - |
+| RI.7 | The system should store available driver license for each Driver   | O | - | - | None | - | - | - | - | - |
+| TRK.1 | System provides tracking number for user when placing taxi order is completed.   | M | - | - | None | - | - | - | - | - |
+| TRK.2 | Tracking number is unique. Only one tracking number per TO exists.   | M | - | - | None | - | - | - | - | - |
+| TRK.3 | TO that was entered by user, is placed into queue.  | M | - | - | None | - | - | - | - | - |
+| DSH.1 | Driver, Administrator, Customer User are operating their own dashboards.  | M | - | - | None | - | - | - | - | - |
+| DSH.2 | Dashboard for Driver consists of TOs that are in “Queued”, “Updated”, “Assigned” to this particular driver, “In progress” - conducted by this particular driver.  | M | - | - | None | - | - | - | - | - |
+| DSH.3 | Driver Dashboard also displays TO history - it allows driver to view his “Completed” TO.  | O | - | - | None | - | - | - | - | - |
+| DSH.4 | Dashboard for Customer User consists of TOs  that were created by this user.  | M | - | - | None | - | - | - | - | - |
+| DSH.5 | Registered and logged in customer user can review their past and ongoing TO on user dashboard.  | M | - | - | None | - | - | - | - | - |
+| DSH.6 | For non-logged in users it should be possible to review TO by specifying tracking number. In this case user dashboard is displayed with 1 TO.  | M | - | - | None | - | - | - | - | - |
+| DSH.7 | Admin user can view dashboard of any user.  | O | - | - | None | - | - | - | - | - |
+| DSH.8 | It should be possible to add comments to TOs (positive or negative feedback). Comments are visible to all users who can see this TO.  | O | - | - | None | - | - | - | - | - |
