@@ -65,3 +65,20 @@
 | DSH.6 | For non-logged in users it should be possible to review TO by specifying tracking number. In this case user dashboard is displayed with 1 TO.  | M | - | - | None | - | - | - | - | - |
 | DSH.7 | Admin user can view dashboard of any user.  | O | - | - | None | - | - | - | - | - |
 | DSH.8 | It should be possible to add comments to TOs (positive or negative feedback). Comments are visible to all users who can see this TO.  | O | - | - | None | - | - | - | - | - |
+| EML.1 | The system should send e-mails to users, based on business rules.  | M | - | - | None | - | - | - | - | - |
+| EML.2 | The system should notify users via personal e-mails, and via e-mails sent to user groups.  | M | - | - | None | - | - | - | - | - |
+| EML.3 | The system should notify users when TO changes its state from “Queued” to “In progress” with corresponding information  | M | - | - | None | - | - | - | - | - |
+| EML.4 | The system should notify driver when TO changes its state from “Queued” to “Updated” with corresponding information  | M | - | - | None | - | - | - | - | - |
+| EML.5 | The system should notify users when TO changes its state from “Assigned” to “Refused” with corresponding information  | M | - | - | None | - | - | - | - | - |
+| EML.6 | The system should notify users when TO changes its state from “In progress” to “Completed” with corresponding information  | M | - | - | None | - | - | - | - | - |
+| EML.7 | The system should notify users when his account is included to “black list”  | M | - | - | None | - | - | - | - | - |
+| INT.1 | The system should integrate with map service  | M | - | - | None | - | - | - | - | - |
+| INT.2 | At least 1 business operation can be performed directly from map window.  | M | - | - | None | - | - | - | - | - |
+| REP.1 | The system should generate reports and apply filters.  | M | - | - | None | - | - | - | - | - |
+| REP.2 | The system should provide report functionality to user groups based on access rules.  | M | - | - | None | - | - | - | - | - |
+| REP.3 | The system should create RI reports  | M | - | - | None | - | - | - | - | - |
+| REP.4 | The system should provide TO reports  | M | - | - | None | - | - | - | - | - |
+| REP.5 | System should provide an ability to export any prepared report into Excel format.  | M | - | - | None | - | - | - | - | - |
+| DP.1 | At least 100 cars exist in system  | M | - | - | None | - | - | - | - | - |
+| DP.2 | At least 10000 TOs exist in system  | M | - | - | None | - | - | - | - | - |
+| DP.3 | At least 1000 users exist in system  | M | - | - | None | - | - | - | - | - |
