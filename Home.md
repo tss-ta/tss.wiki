@@ -24,7 +24,7 @@
 Логин и пароль для удалённого доступа к PostgreSQL, установленной на сервере, можно получить у меня. Инструкцию по подключению можно найти в конце страницы [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle).
 
 ## DataSource
-В коде не нужно явно указывать URL, логин и пароль для соединения с БД. Опеншифт в настройках сервера создаёт DataSource, который и смотрит на нашу БД. Вот как это выглядит в настройках, если интересно: [`standalone.xml`](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L114).
+В коде не нужно явно указывать URL, логин и пароль для соединения с БД. OpenShift в настройках сервера создаёт DataSource, который и смотрит на нашу БД. Вот как это выглядит в настройках, если интересно: [`standalone.xml`](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L114).
 
 Таким образом, чтобы получить в коде нашего приложения DataSource, нжно сделать в контексте лукап вот этого имени: `java:jboss/datasources/PostgreSQLDS`.
 
