@@ -15,13 +15,22 @@
 ## Программное обеспечение, его версии
 На сервере:
 * Java 1.7
-* JBossAS 7.1
+* JBossAS 7.1.1
 * PostgreSQL 9.2 (также, вероятно, будем использовать In-Memory DB H2)
 * Jenkins 1.565.3 (версии Дженкинса могут обновляться хостером)
 * Twitter Bootstrap 3.3.4
 * JQuery 1.11.2 (требуется для Twitter Bootstrap)
 
-Логин и пароль для удалённого доступа к PostgreSQL, установленной на сервере, можно получить у меня. Инструкцию по подключению можно найти в конце страницы [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle). В самом приложении логин и пароль не нужны — JBossAS уже имеет сконфигурированный DataSource, который смотрит на БД. Таким образом, нужно только знать имя этого DataSource-а.
+Логин и пароль для удалённого доступа к PostgreSQL, установленной на сервере, можно получить у меня. Инструкцию по подключению можно найти в конце страницы [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle).
+
+## DataSource
+В коде не нужно явно указывать URL, логин и пароль для соединения с БД. Опеншифт в настройках сервера создаёт DataSource, который и смотрит на нашу БД. Вот как это выглядит в настройках, если интересно: [`standalone.xml`](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L114).
+
+Таким образом, чтобы получить в коде нашего приложения DataSource, нжно сделать в контексте лукап вот этого имени: `java:jboss/datasources/PostgreSQLDS`.
+
+Для локальной работы отредактируйте `standalone.xml` вашего локально установленного сервера JBossAS 7.1.1 **(не тот `standalone.xml`, что в нашем репозитории!)** аналогичным образом, только:
+* Или установите у себя переменные окружения `OPENSHIFT_POSTGRESQL_DB_HOST`, `OPENSHIFT_POSTGRESQL_DB_PORT`, `OPENSHIFT_APP_NAME`, `OPENSHIFT_POSTGRESQL_DB_USERNAME`, `OPENSHIFT_POSTGRESQL_DB_PASSWORD`, указав в них соответственно URL, порт, название схемы БД, логин и пароль к вашему локально установленному PostgreSQL-ю.
+* Или в `standalone.xml` вашего локально установленного сервера JBossAS 7.1.1 прямо вместо этих переменных укажите ваши значения URL-а, порта, названия схемы БД, логина и пароля к вашему локально установленному PostgreSQL-ю.
 
 ## Что дальше
 На странице [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle) написано, как предлагается работать в этом окружении. Читайте, спрашивайте.
