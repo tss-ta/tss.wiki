@@ -83,3 +83,8 @@ There are plenty of them but fill free to add some more.
 * (DP 2) Any special services have to be presented in those 10000 TOs?
 * (OOS 1) No means for addition of another language should be provided?
 * (OOS 2) What is meant by location management? Is it translation of addresses into coordinates and vice versa?
+
+Some new questions
+* Does any mechanic for TO matching or assigning to drivers need to be implemented? Especially for Celebration taxi service.
+* There is nothing said in requirements about some interface for driver to view queued TOs. can he view all queued TOs or only suitable for him?
+* Can one registered user have many roles or only one? I.e. can admin order a taxi?
