@@ -25,7 +25,7 @@
 ## Как развернуть проект локально
 1. Через IDE вытянуть проект из репозитория. В настройкай проекта в параметрах компиляции установить JDK 1.7
 2. Скачать и установить [JBoss AS 7.1.1 Final](http://jbossas.jboss.org/downloads/)
-3. В папке с сервером найти файл standalone.xml  в \jboss-as-7.1.1.Final\standalone\configuration. В файле в [этой строке](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L494)значение параметра enable-welcome-root должно быть false.
+3. В папке с сервером найти файл standalone.xml  в \jboss-as-7.1.1.Final\standalone\configuration. В файле в [этой строке](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L494) значение параметра enable-welcome-root должно быть false.
 4. Настроить подключение к БД как показато ниже.
 
 ## DataSource
