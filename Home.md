@@ -26,13 +26,13 @@
 1. Через IDE вытянуть проект из репозитория. В настройкай проекта в параметрах компиляции установить JDK 1.7
 2. Скачать и установить [JBoss AS 7.1.1 Final](http://jbossas.jboss.org/downloads/)
 3. В папке с сервером найти файл standalone.xml  в \jboss-as-7.1.1.Final\standalone\configuration. В этом файле найти блок  
-<subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="false">
+//<subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="false">
             <connector name="http" protocol="HTTP/1.1" scheme="http" socket-binding="http"/>
             <virtual-server name="default-host" enable-welcome-root="true">
                 <alias name="localhost"/>
                 <alias name="example.com"/>
             </virtual-server>
-        </subsystem> 
+        </subsystem>// 
 		и изменить значение параметра enable-welcome-root с true на false.
 4. Настроить подключение к БД как показато [тут](https://github.com/tss-ta/tss/wiki#datasource/)
 ## DataSource
