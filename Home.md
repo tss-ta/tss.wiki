@@ -23,7 +23,7 @@
 
 Логин и пароль для удалённого доступа к PostgreSQL, установленной на сервере, можно получить у меня. Инструкцию по подключению можно найти в конце страницы [Deployment lifecycle](https://github.com/tss-ta/tss/wiki/Deployment-lifecycle).
 ## Как развернуть проект локально
-1. Через IDE вытянуть проект из репозитория. В настройкай проекта в параметрах компиляции установить JDK 1.7
+1. Вытягиваем проект из репозитория и открываем в IDE. В настройкай проекта в параметрах компиляции установить JDK 1.7
 2. Скачать и установить [JBoss AS 7.1.1 Final](http://jbossas.jboss.org/downloads/)
 3. В папке с сервером \jboss-as-7.1.1.Final\standalone\configuration найти файл standalone.xml. В файле в [этой строке](https://github.com/tss-ta/tss/blob/master/.openshift/config/standalone.xml#L494) значение параметра enable-welcome-root должно быть false.
 4. Настроить подключение к БД как показато [тут](https://github.com/tss-ta/tss/wiki#datasource).
