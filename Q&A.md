@@ -11,6 +11,6 @@
 * Create deliverable(milestone) on github and add labels to issues [Stanislav Zabielin]
 * Fix ER diagram(groups,roles, services, car-driver rel)
 * Create DAO by 23.04 [Stanislav Zabielin]
-* User should be able to register and login into system by 23.04
+* User should be able to register and login into system by 23.04(Shaban)
 
 * Send letter by 23.04 with design, weekly report, traceability matrix 
