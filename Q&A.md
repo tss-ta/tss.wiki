@@ -8,9 +8,9 @@
 * Create software design document(draft, ieee)
 * Prioritize requirements, decide which requirements will be delivered in each release
 * Prepare plan. Plan should contain tasks and requirements splitted to 5 releases. Every release contains list of tasks and requirements which will be developed, designed and tested.
-* Create deliverable(milestone) on github and add labels to issues 
+* Create deliverable(milestone) on github and add labels to issues [Stanislav Zabielin]
 * Fix ER diagram(groups,roles, services, car-driver rel)
-* Create DAO by 23.04
+* Create DAO by 23.04 [Stanislav Zabielin]
 * User should be able to register and login into system by 23.04
 
 * Send letter by 23.04 with design, weekly report, traceability matrix 
