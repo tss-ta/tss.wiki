@@ -4,5 +4,13 @@
 
 
 ## Студентам
-* Подготовить черновой вариант tracibility matrix на 16 апреля.
-* Prepare the plan by 16 april
+*Create shared folder for each release with documents
+*Create software design document(draft, ieee)
+*Prioritize requirements, decide which requirements will be delivered in each release
+*Prepare plan. Plan should contain tasks and requirements splitted to 5 releases. Every release contains list of tasks and requirements which will be developed, designed and tested.
+*Create deliverable(milestone) on github and add labels to issues 
+*Fix ER diagram(groups,roles, services, car-driver rel)
+*Create DAO by 23.04
+*User should be able to register and login into system by 23.04
+
+*Send letter by 23.04 with design, weekly report, traceability matrix 
