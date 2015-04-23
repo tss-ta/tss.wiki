@@ -8,4 +8,5 @@
 
 
 ### Customer/Guest functionality
-*Shaban Viktor
+* Shaban Viktor
+* Stanislav Zabielin
