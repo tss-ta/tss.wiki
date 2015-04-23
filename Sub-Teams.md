@@ -10,3 +10,4 @@
 ### Customer/Guest functionality
 * Shaban Viktor
 * Stanislav Zabielin
+* Mareneth Olesya
