@@ -1,6 +1,7 @@
 ### Administrator functionality
 * Maksym Brunarskyi
 * Kyrylo Berehovyi
+* Rudenko Illia
 
 
 ### Driver functionality
