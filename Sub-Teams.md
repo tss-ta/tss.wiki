@@ -1,4 +1,4 @@
-### Should we separate TO lifecycle management in separate group?
+
 
 ### Administrator functionality
 * Maksym Brunarskyi
@@ -14,3 +14,6 @@
 * Shaban Viktor
 * Stanislav Zabielin
 * Mareneth Olesya
+
+
+### Should we separate TO lifecycle management in separate group?
