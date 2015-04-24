@@ -16,4 +16,4 @@
 * Mareneth Olesya
 
 
-### Should we separate TO lifecycle management in separate group?
+### Should we place TO lifecycle management in separate group/team?
