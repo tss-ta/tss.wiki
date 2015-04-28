@@ -8,6 +8,7 @@
 
 ### Driver functionality
 * Vitalii Chekaliuk
+* Olga Gorbatiuk
 
 
 ### Customer/Guest functionality
